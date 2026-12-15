@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>com.longkeyy.macos-calendar</string>
+	<key>CFBundleName</key>
+	<string>日历助手</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>用于查询、创建和更新日程及提醒</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>用于查询、创建和更新日程及提醒</string>
+</dict>
+</plist>
